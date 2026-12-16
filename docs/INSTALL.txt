@@ -1,0 +1,47 @@
+店长娜洛  |  Tavern Manager Nalu   v3.3.2.3
+Drunken Goddess Reflux  ·  酒鬼女神的酒诡    |    Steam / Windows    |    Unofficial
+
+ENGLISH
+The full visual replacement includes 54 clips, 185 textures and a mouth placement table.
+It leaves voices, the opening movie, some story illustrations and ending thumbnails unchanged.
+This build softens the border around dialogue mouth sprites. No previous version is needed.
+
+1. Quit the game. Back up earlier Nalu/FoxGirl files and conflicting Femme Soule
+   visual replacements outside Content\Paks. If using the switcher, use its restore
+   function first. Choose one installation method.
+2. Extract this archive into an empty folder. In Steam, browse the game's local files.
+   Find the folder containing PUKEY_GODDESS_SHOT_TRICK.exe.
+3. Copy only the extracted PUKEY_GODDESS_SHOT_TRICK folder beside the EXE, merging
+   folders. Stop if asked to overwrite a file. Leave all original game files intact.
+   You can also copy just the six files into the target below, creating ~mods if needed.
+4. Launch from Steam. Check the standing portrait and a speaking scene.
+
+TARGET (relative to the directory containing the EXE)
+PUKEY_GODDESS_SHOT_TRICK\Content\Paks\~mods\
+
+FILES (each name requires .pak, .ucas and .utoc)
+NaluVisuals_v3323_1050_P
+NaluTextures_v3323_1051_P
+
+To uninstall, exit the game and remove only these six files. Restore any previous
+backups separately. Keep unrelated mods and the game's own packages.
+If nothing changes, check that the target path was not accidentally nested twice.
+If startup fails after a game update, move the six files out and retry without the mod.
+
+简体中文
+适用于 Windows 版 Steam 游戏，完整外观包无需前置版本。包含 54 段动画、185 张贴图及
+一份口型定位表。本版修正对白嘴部周围的方框。语音、片头、部分剧情 CG 和结局缩略图仍为原版。
+
+1. 完全退出游戏。把旧版娜洛、FoxGirl 及替换法姆的冲突外观包备份到 Content\Paks 之外。
+   如正在用切换器，先在切换器内恢复原版。两种安装方式任选一种。
+2. 先解压到空文件夹。在 Steam 库右键游戏，选择「管理」→「浏览本地文件」。
+3. 把解压出的 PUKEY_GODDESS_SHOT_TRICK 文件夹复制到游戏 EXE 同级，允许合并文件夹。
+   如果提示覆盖文件，请停下检查。也可手动把六个文件复制到上面的 TARGET 位置。
+   缺少 ~mods 时可新建。注意不要重复嵌套目录。
+4. 核对上面两组文件各有 .pak、.ucas、.utoc，再通过 Steam 启动，检查立绘和对白。
+
+卸载或更新前请退出游戏，只移出上述六个文件。需要时放回之前备份的旧版。
+请保留原版游戏包及无关 MOD。游戏更新后如遇启动异常，先移出这六个文件复查。
+
+Unofficial fan project. Visual assets include AI-generated artwork and local processing.
+本作品为《酒鬼女神的酒诡》的非官方二次创作。角色画稿含 AI 生成内容。

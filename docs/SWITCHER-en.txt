@@ -1,0 +1,18 @@
+Tavern Manager Nalu v3.3.2.3 | Drunken Goddess Reflux | Windows Steam
+Unofficial, Chinese-language switcher. .NET Framework 4.7.1 or newer.
+The executable is unsigned. If you prefer to avoid an executable, use the manual ZIP.
+
+1. Close the game. Extract the switcher into a writable folder outside the game.
+   This build already includes the six files. Do not install the manual ZIP alongside it.
+2. Run NaluModSwitcher.exe. Use 选择目录 if auto-detection fails. Choose the folder
+   containing PUKEY_GODDESS_SHOT_TRICK.exe, Steam App ID 4150720.
+3. Select 启用娜洛 to enable. Look for 娜洛 V3.3.2.3. Start normally through Steam.
+4. 恢复原版外观 disables the recognized Nalu files. 撤销 reverses the previous switch.
+   查看备份 opens the local backup folder. 刷新状态 refreshes the status.
+
+Keep %LOCALAPPDATA%\NaluModSwitcher to preserve backups. If an older Nalu version is
+present, back it up first. Allow 1 GB on the system drive and 500 MB on the game drive
+when upgrading. Move conflicting visual replacements outside Content\Paks before use.
+Voice packs are independent. The two installation methods supply identical visual assets.
+If a switch is interrupted, close the game and use the recovery button on reopening.
+Restore the original appearance before removing the tool. Keep any needed backups.
