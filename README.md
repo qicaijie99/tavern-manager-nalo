@@ -1,4 +1,4 @@
-# 店长娜洛 · Tavern Manager Nalu
+# 店长娜洛 · Tavern Manager Nalo
 
 [**下载切换器整合版 · Windows**](https://github.com/qicaijie99/tavern-manager-nalu/releases/download/v3.3.2.3/Nalu-Switcher-3.3.2.3-Windows.zip)　｜　[**下载手动版 · 无 EXE**](https://github.com/qicaijie99/tavern-manager-nalu/releases/download/v3.3.2.3/Nalu-Visuals-3.3.2.3.zip)　｜　[English](#english)
 
